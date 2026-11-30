@@ -46,13 +46,16 @@ version-file = "conda_meta_mcp/_version.py"
 [tool.hatch.version]
 source = "vcs"
 
+[tool.pixi.constraints]
+python = "<3.15"
+
 [tool.pixi.dependencies]
 argparse-manpage = ">=4.7,<5"
 conda = ">=26.5,<27"
 conda-forge-metadata = ">=0.16,<0.17"
 conda-libmamba-solver = "*"
 conda-package-streaming = ">=0.12.0,<0.14"
-fastmcp = ">=4.1.0,<4.2.0"
+fastmcp = ">=4.2.6,<4.3.0"
 libmambapy = ">=2.4.0,<3"
 pydantic-monty = "*"
 pyyaml = ">=6.0.3,<7"
@@ -62,7 +65,7 @@ requests = ">=2,<3"
 dev = ["test"]
 
 [tool.pixi.feature.test]
-platforms = ["linux-64", "linux-aarch64", "osx-64", "osx-arm64", "win-64"]
+platforms = ["linux-64", "linux-aarch64-glibc-2-34", "osx-64", "osx-arm64", "win-64"]
 
 [tool.pixi.feature.test.dependencies]
 pixi-diff-to-markdown = ">=0.3.5,<0.4"
@@ -84,7 +87,7 @@ conda-meta-mcp = { path = ".", editable = true, extras = ["argparse-manpage", "c
 
 [tool.pixi.workspace]
 channels = ["conda-forge"]
-platforms = ["linux-64", "linux-aarch64", "osx-64", "osx-arm64", "win-64"]
+platforms = ["linux-64", { subdir = "linux-aarch64", glibc = "2.34" }, "osx-64", "osx-arm64", "win-64"]
 
 [tool.pytest.ini_options]
 addopts = """

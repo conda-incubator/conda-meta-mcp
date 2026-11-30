@@ -24,7 +24,7 @@ def _build_code_mode_transform():
     code_mode = importlib.import_module("fastmcp.experimental.transforms.code_mode")
 
     sandbox = code_mode.MontySandboxProvider(
-        limits={"max_duration_secs": 30, "max_memory": 2_000_000_000}
+        limits={"max_feed_duration_secs": 30, "max_memory": 2_000_000_000}
     )
     return code_mode.CodeMode(
         discovery_tools=[code_mode.ListTools(), code_mode.GetSchemas()],

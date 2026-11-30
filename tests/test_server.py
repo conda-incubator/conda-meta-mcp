@@ -76,7 +76,7 @@ def test_build_code_mode_transform__configured(monkeypatch):
     assert isinstance(transform.discovery_tools[0], FakeListTools)
     assert isinstance(transform.discovery_tools[1], FakeGetSchemas)
     assert transform.sandbox_provider.limits == {
-        "max_duration_secs": 30,
+        "max_feed_duration_secs": 30,
         "max_memory": 2_000_000_000,
     }
 
