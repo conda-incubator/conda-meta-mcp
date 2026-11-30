@@ -1,12 +1,12 @@
 {
   "environment": {
-    "fastmcp": "4.1.6",
+    "fastmcp": "4.2.6",
     "mcp": "2.3.0"
   },
   "serverInfo": {
     "name": "Conda ECO System Meta Data MCP",
     "title": null,
-    "version": "4.1.6",
+    "version": "4.2.6",
     "description": null,
     "websiteUrl": null,
     "icons": null
