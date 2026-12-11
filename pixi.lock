@@ -999,7 +999,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/simdjson-5.3.0-h4dbf13b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/spdlog-1.17.0-hb6aa676_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/ty-1.3.0-h39d0f39_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/ty-1.4.0-h39d0f39_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/watchfiles-1.3.0-ha65546b_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/websockets-17.4-py314hfe1a184_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/wrapt-2.5.2-py314hfe1a184_0.conda
@@ -1200,7 +1200,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/simdjson-5.3.0-h45ce4d5_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/spdlog-1.17.0-hb3fff47_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/tk-8.6.13-noxft_hf03c496_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ty-1.3.0-h4cb7313_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ty-1.4.0-h4cb7313_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/watchfiles-1.3.0-h228412b_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/websockets-17.4-py314ha22a00f_2.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/wrapt-2.5.2-py314ha22a00f_0.conda
@@ -1513,7 +1513,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-64/simdjson-5.1.1-h41675c4_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/spdlog-1.17.0-hff65b85_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/tk-8.6.13-ha6c374e_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-64/ty-1.3.0-h74b778f_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-64/ty-1.4.0-h74b778f_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/watchfiles-1.3.0-h1cb261c_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/websockets-17.4-py314hb344954_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-64/wrapt-2.5.2-py314he3ee658_0.conda
@@ -1700,7 +1700,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/simdjson-5.3.0-he80e296_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/spdlog-1.17.0-h760df91_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/tk-8.6.13-hbeba79b_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ty-1.3.0-heb080a2_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/osx-arm64/ty-1.4.0-heb080a2_0.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/watchfiles-1.3.0-haff0fb3_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/websockets-17.4-py314hb910c9e_2.conda
       - conda: https://conda.anaconda.org/conda-forge/osx-arm64/wrapt-2.5.2-py314hef190fd_0.conda
@@ -1878,7 +1878,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/win-64/simdjson-5.3.0-h18f690b_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/spdlog-1.17.0-hd227c35_2.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/win-64/ty-1.3.0-h9aa7881_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/win-64/ty-1.4.0-h9aa7881_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/ucrt-10.0.26100.0-h57928b3_0.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/vc-14.5-h17caf24_45.conda
       - conda: https://conda.anaconda.org/conda-forge/win-64/vc14_runtime-14.52.37029-hfcedb63_45.conda
@@ -3257,20 +3257,19 @@ packages:
     - tk >=8.6.13,<8.7.0a0
   size: 3566806
   timestamp: 1787272857910
-- conda: https://conda.anaconda.org/conda-forge/linux-64/ty-1.3.0-h39d0f39_0.conda
-  sha256: 9b1ce4feae4962341e240b51c09f032c1ee0e2c140910834f340952175726c80
-  md5: 0c9348ab79fe423d45aafc9b2b16022a
+- conda: https://conda.anaconda.org/conda-forge/linux-64/ty-1.4.0-h39d0f39_0.conda
+  sha256: 156af61b95805612ec4e5621ad46c887b0873b2a0e5d4704f27e8943183438bd
+  md5: 84fe81d88df74946a5cea493f26e2fb2
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=15
   constrains:
   - __glibc >=2.17
   license: MIT
-  purls:
-  - pkg:pypi/ty?source=compressed-mapping
+  purls: []
   run_exports: {}
-  size: 14441064
-  timestamp: 1796719036289
+  size: 14557991
+  timestamp: 1796958759749
 - conda: https://conda.anaconda.org/conda-forge/linux-64/watchfiles-1.3.0-ha65546b_2.conda
   noarch: python
   sha256: 477bd4b4ab1fbdf3cd81cfc2c29925d98b288ae797287606be3f7a8ffcd90584
@@ -4819,19 +4818,18 @@ packages:
     - tk >=8.6.13,<8.7.0a0
   size: 3664220
   timestamp: 1787272859143
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ty-1.3.0-h4cb7313_0.conda
-  sha256: c7df1d9b1141e5fde04000baef3e27f21ab7ffdcd542426783d4ec8e524a494e
-  md5: 37b2aebc707a016bdb928e1299227a6d
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/ty-1.4.0-h4cb7313_0.conda
+  sha256: 5c6a65a75b084161905d53b5ee4258af93a436f0f9c0cd51e05d13ee3cfdf75a
+  md5: 587d6c061017bfe243112dd0d63f3c4a
   depends:
   - libgcc >=15
   constrains:
   - __glibc >=2.17
   license: MIT
-  purls:
-  - pkg:pypi/ty?source=compressed-mapping
+  purls: []
   run_exports: {}
-  size: 14090792
-  timestamp: 1796719038884
+  size: 14189200
+  timestamp: 1796958759656
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/watchfiles-1.3.0-h228412b_2.conda
   noarch: python
   sha256: eb2f756cdd7c0fa9f8a2f1536bbe6f2b4a6ee9fbf1a8ff8ae026308ebbf38dbf
@@ -8279,9 +8277,9 @@ packages:
     - tk >=8.6.13,<8.7.0a0
   size: 3512384
   timestamp: 1787272935349
-- conda: https://conda.anaconda.org/conda-forge/osx-64/ty-1.3.0-h74b778f_0.conda
-  sha256: 6367d76d0ccbb0d2a725ce2db75fac2f1dc6460f527ac56b4e2207539c58f359
-  md5: 3e837e5b372a9a99f5389df8fe48bab3
+- conda: https://conda.anaconda.org/conda-forge/osx-64/ty-1.4.0-h74b778f_0.conda
+  sha256: 61699c028be03ce2ff98e500525dc6715a377f38a92e1dec80f15610b7f1235f
+  md5: a765c99a69c0ee0cab13f09656ace649
   depends:
   - __osx >=11.0
   constrains:
@@ -8289,8 +8287,8 @@ packages:
   license: MIT
   purls: []
   run_exports: {}
-  size: 14045053
-  timestamp: 1796719107153
+  size: 14102648
+  timestamp: 1796958804270
 - conda: https://conda.anaconda.org/conda-forge/osx-64/watchfiles-1.3.0-h1cb261c_2.conda
   noarch: python
   sha256: 13ca63ba04c41caa9c4ad35addf3c7edad677705bfa8bc801eca09dd3322810f
@@ -9608,9 +9606,9 @@ packages:
     - tk >=8.6.13,<8.7.0a0
   size: 3342183
   timestamp: 1787272852357
-- conda: https://conda.anaconda.org/conda-forge/osx-arm64/ty-1.3.0-heb080a2_0.conda
-  sha256: 0fb3d70bb8f0d68be8af749f341792a0a53165d506bb6e1fb97fe64e547a6be8
-  md5: a4b59f3881f07b7aabeda894946a7988
+- conda: https://conda.anaconda.org/conda-forge/osx-arm64/ty-1.4.0-heb080a2_0.conda
+  sha256: d6a93973ed0b29d410b81fda83aa315ef3e82c46bd8d923681e940cff37a7051
+  md5: 81edf17ed3880685978204703310fba2
   depends:
   - __osx >=11.0
   constrains:
@@ -9618,8 +9616,8 @@ packages:
   license: MIT
   purls: []
   run_exports: {}
-  size: 13065686
-  timestamp: 1796719049208
+  size: 13146695
+  timestamp: 1796958770461
 - conda: https://conda.anaconda.org/conda-forge/osx-arm64/watchfiles-1.3.0-haff0fb3_2.conda
   noarch: python
   sha256: 50ea5b1632c23af77da47f7d51a2be054ee8c84abb51b32582b95e6433467660
@@ -10876,19 +10874,18 @@ packages:
     - tk >=8.6.13,<8.7.0a0
   size: 3782376
   timestamp: 1787272860855
-- conda: https://conda.anaconda.org/conda-forge/win-64/ty-1.3.0-h9aa7881_0.conda
-  sha256: 8e53cf32f1393c487d0927c59fd8521bb4ea9e27f678500f52c7ca438049993b
-  md5: ce436fda38caabc4c491862d1f7214a9
+- conda: https://conda.anaconda.org/conda-forge/win-64/ty-1.4.0-h9aa7881_0.conda
+  sha256: cb7f0876a6e836b2ea33963d22c234e50acff0e5ec7373b331f3af77cb666373
+  md5: 62b654eeb917fe81d35abda3ec458472
   depends:
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35211
   - ucrt >=10.0.20348.0
   license: MIT
-  purls:
-  - pkg:pypi/ty?source=compressed-mapping
+  purls: []
   run_exports: {}
-  size: 14035428
-  timestamp: 1796719028956
+  size: 14133456
+  timestamp: 1796958746731
 - conda: https://conda.anaconda.org/conda-forge/win-64/ucrt-10.0.26100.0-h57928b3_0.conda
   sha256: 3005729dce6f3d3f5ec91dfc49fc75a0095f9cd23bab49efb899657297ac91a5
   md5: 71b24316859acd00bdb8b38f5e2ce328
